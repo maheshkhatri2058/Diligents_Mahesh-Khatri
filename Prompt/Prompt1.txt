@@ -1,0 +1,9 @@
+1.Write a prompt in Cursor to generate synthetic e-commerce data (5 files)?
+=> 
+"Generate 5 synthetic e-commerce data files:
+- customers
+- products
+- orders
+- order_items
+- payments
+Include realistic fields, data types, and consistent foreign keys."

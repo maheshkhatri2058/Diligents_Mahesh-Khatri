@@ -1,0 +1,2 @@
+2. Write a prompt to ingest the CSV data into SQLite
+=>"Create a professional Python script to ingest the 5 synthetic e-commerce CSV files into a SQLite database with proper schema design and error handling".
